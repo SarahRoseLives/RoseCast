@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MainScene" extends="Scene">
+    <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+    
+    <children>
+        <Label
+            id="statusLabel"
+            text="Starting RoseCast Stream..."
+            width="1280"
+            height="100"
+            horizAlign="center"
+            vertAlign="center"
+            translation="[0, 340]"
+            color="0xFFFFFF"
+            font="font:LargeBoldSystemFont" />
+        
+        <Video
+            id="videoPlayer"
+            width="1280"
+            height="720"
+            translation="[0, 0]"
+            visible="true"
+            loop="false" />
+    </children>
+</component>
